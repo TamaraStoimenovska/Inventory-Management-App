@@ -65,3 +65,11 @@ Your app will be available at: [http://localhost:3000](http://localhost:3000)
 - 🎨 **Modern UI** - Clean, professional interface with TailwindCSS
 - 🚀 **Server Actions** - Form handling with Next.js Server Actions
 - 🔄 **Real-time Updates** - Instant UI updates after data changes
+
+
+
+<img width="2667" height="1332" alt="inventoryApp_1" src="https://github.com/user-attachments/assets/e1d1aa2b-0d28-4efc-aa8a-cbf8725480fd" />
+<img width="641" height="926" alt="inventoryApp_5" src="https://github.com/user-attachments/assets/e19067cb-8700-4b65-9197-d39496084b36" />
+<img width="2642" height="1336" alt="inventoryApp_4" src="https://github.com/user-attachments/assets/38ecc009-60ac-42d2-8e6b-8de2ef671a21" />
+<img width="2668" height="1341" alt="inventoryApp_3" src="https://github.com/user-attachments/assets/e37aa04c-e458-47f3-af65-d3083b26ef40" />
+<img width="2666" height="1336" alt="inventoryApp_2" src="https://github.com/user-attachments/assets/02944e3d-ac17-4488-be71-b402b8533401" />
